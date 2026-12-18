@@ -1,0 +1,63 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>VESPER DUEL — read the Ferryman, beat his hand</title>
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+<div id="stage">
+  <div id="river"></div><div id="moon-disc"></div>
+  <header id="topbar">
+    <div class="brand">☾ VESPER DUEL</div>
+    <div id="trick-chip" class="chip">TRICK 1 / 6</div>
+    <div id="omen-banner"></div>
+    <div id="seed-chip" class="chip">SEED 26</div>
+    <button id="mute-btn" class="chip btn" title="M">SOUND ON</button>
+  </header>
+
+  <section id="foe-row">
+    <div class="fighter" id="foe-fighter">
+      <div class="portrait foe-portrait">☾</div>
+      <div class="fighter-name">THE FERRYMAN</div>
+      <div class="life-bar"><div id="foe-life-fill"></div><span id="foe-life-text">20</span></div>
+      <div class="fighter-sub">knows combos · blind to omens</div>
+    </div>
+    <div id="foe-hand" class="hand foe-hand"></div>
+    <div id="foe-total" class="total-chip foe-total">FOE&nbsp;<b>0</b></div>
+  </section>
+
+  <section id="mid-row">
+    <div id="combo-legend"></div>
+    <div id="versus">
+      <div id="verdict">Pick cards to beat his telegraphed hand</div>
+      <div id="score-line"><span id="my-total">YOU —</span><span id="vs">VS</span><span id="his-total">FOE —</span></div>
+      <div id="breakdown"></div>
+      <div id="controls">
+        <div id="energy" title="Energy"></div>
+        <button id="play-btn">PLAY TRICK ⏎</button>
+        <button id="clear-btn">CLEAR</button>
+      </div>
+      <div id="momentum-line"></div>
+    </div>
+    <div id="trick-log"></div>
+  </section>
+
+  <section id="player-row">
+    <div class="fighter" id="player-fighter">
+      <div class="portrait player-portrait">▲</div>
+      <div class="fighter-name">YOU</div>
+      <div class="life-bar"><div id="player-life-fill"></div><span id="player-life-text">20</span></div>
+      <div class="fighter-sub">keys 1–7 pick · ⏎ play</div>
+    </div>
+    <div id="player-hand" class="hand player-hand"></div>
+    <div id="deck-chip" class="total-chip">DECK&nbsp;<b>22</b></div>
+  </section>
+
+  <div id="overlay"></div>
+  <div id="fx"></div>
+</div>
+<script type="module" src="src/main.js"></script>
+</body>
+</html>
